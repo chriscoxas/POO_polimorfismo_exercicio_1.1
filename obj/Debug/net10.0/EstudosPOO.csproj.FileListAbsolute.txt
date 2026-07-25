@@ -1,0 +1,15 @@
+C:\Users\vh340\OneDrive\Área de Trabalho\c#\EstudosPOO\bin\Debug\net10.0\EstudosPOO.exe
+C:\Users\vh340\OneDrive\Área de Trabalho\c#\EstudosPOO\bin\Debug\net10.0\EstudosPOO.deps.json
+C:\Users\vh340\OneDrive\Área de Trabalho\c#\EstudosPOO\bin\Debug\net10.0\EstudosPOO.runtimeconfig.json
+C:\Users\vh340\OneDrive\Área de Trabalho\c#\EstudosPOO\bin\Debug\net10.0\EstudosPOO.dll
+C:\Users\vh340\OneDrive\Área de Trabalho\c#\EstudosPOO\bin\Debug\net10.0\EstudosPOO.pdb
+C:\Users\vh340\OneDrive\Área de Trabalho\c#\EstudosPOO\obj\Debug\net10.0\EstudosPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vh340\OneDrive\Área de Trabalho\c#\EstudosPOO\obj\Debug\net10.0\EstudosPOO.AssemblyInfoInputs.cache
+C:\Users\vh340\OneDrive\Área de Trabalho\c#\EstudosPOO\obj\Debug\net10.0\EstudosPOO.AssemblyInfo.cs
+C:\Users\vh340\OneDrive\Área de Trabalho\c#\EstudosPOO\obj\Debug\net10.0\EstudosPOO.csproj.CoreCompileInputs.cache
+C:\Users\vh340\OneDrive\Área de Trabalho\c#\EstudosPOO\obj\Debug\net10.0\EstudosPOO.dll
+C:\Users\vh340\OneDrive\Área de Trabalho\c#\EstudosPOO\obj\Debug\net10.0\refint\EstudosPOO.dll
+C:\Users\vh340\OneDrive\Área de Trabalho\c#\EstudosPOO\obj\Debug\net10.0\EstudosPOO.pdb
+C:\Users\vh340\OneDrive\Área de Trabalho\c#\EstudosPOO\obj\Debug\net10.0\EstudosPOO.genruntimeconfig.cache
+C:\Users\vh340\OneDrive\Área de Trabalho\c#\EstudosPOO\obj\Debug\net10.0\ref\EstudosPOO.dll
+C:\Users\vh340\OneDrive\Área de Trabalho\c#\EstudosPOO\obj\Debug\net10.0\EstudosPOO.sourcelink.json
