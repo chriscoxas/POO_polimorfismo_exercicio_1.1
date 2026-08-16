@@ -1,12 +1,23 @@
-
 class Produtos
 {
-    public string Nome;
-    public int Salario;
+    public string Nome { get ;  set;}   
+    public double Preco{get;  set;}
+    public int Quantidade{get; set;}
 
-    public void MostrarDados()
+    public void AdicionarEstoque(int quantidade)
     {
-        Console.WriteLine("Nome: " + Nome + " Salario: " + Salario);
+        Quantidade += quantidade;
+    }
+
+    public void RetirarEstoque(int quantidade)
+    {
+        Quantidade -= quantidade;
+    }
+
+    public virtual void MostrarEstoque()
+    {   
+        Console.WriteLine($" Nome: {Nome}\n Quantidade: {Preco}\n Preço: {Quantidade} ");
         
     }
+
 }

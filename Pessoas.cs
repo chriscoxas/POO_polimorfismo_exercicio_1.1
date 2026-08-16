@@ -1,10 +1,16 @@
 class Pessoas : Produtos
 {
-        public int Bonus;
+    public double garantia;
 
-    public void CalcularSalarioFinal( int bonus)
+    public override void MostrarEstoque()
     {
-        Bonus = bonus;
-        Salario += Bonus;
+        garantia += 5;
+        base.MostrarEstoque();
+        Console.WriteLine($" Garantia {garantia}\n");
+        //Console.WriteLine($"Nome: {Nome}\n Preço: {Preco}\n Quantidade: {Quantidade}\n Garantia: {garantia}\n");
+        
     }
 }
+
+
+

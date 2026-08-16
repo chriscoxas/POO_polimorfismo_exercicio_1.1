@@ -2,11 +2,16 @@
 {
     static void Main(string[] args)
     {
-        Pessoas obj = new Pessoas();
-        obj.Nome = "Fernando";
-        obj.Salario = 1000;
-        obj.CalcularSalarioFinal(300);
-        obj.MostrarDados();
+        Produtos obj = new Pessoas();
+        obj.Nome = "Notebook";
+        obj.Preco = 2500;
+        obj.Quantidade = 10;
+        obj.MostrarEstoque();
         
+        Produtos obj2 = new  Alimento();
+        obj2.Nome = "Arroz";
+        obj2.Preco = 10;
+        obj2.Quantidade = 15;
+        obj2.MostrarEstoque();
     }
-} 
+}
